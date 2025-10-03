@@ -1,0 +1,4 @@
+操作系统: Windows, macOS, Linux
+浏览器: Chrome, Firefox, Safari, Edge
+语言: 中文, 英文, 日文
+分辨率: 1920x1080, 1366x768, 1536x864
